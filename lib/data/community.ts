@@ -1,0 +1,96 @@
+import type { CommunityPost, LeaderboardEntry } from '@/lib/types'
+
+export const posts: CommunityPost[] = [
+  {
+    id: 'p-01',
+    author: 'Nova Reyes',
+    handle: '@novareyes',
+    avatarSeed: 'NR',
+    timeAgo: '12m',
+    title: 'Chromastone is the most underrated defensive form, full stop',
+    body: 'Absorbing a beam and returning it as a UV blast means the counter-play is basically "do not use energy weapons". Against 80% of the villain roster that is an instant win condition.',
+    tags: ['Theory', 'Chromastone'],
+    likes: 412,
+    comments: 63,
+  },
+  {
+    id: 'p-02',
+    author: 'Kade Oyelaran',
+    handle: '@kade.exe',
+    avatarSeed: 'KO',
+    timeAgo: '48m',
+    title: 'Ranking every Omnitrix generation by actual field reliability',
+    body: 'Mk-10 wins on stability, Gen 2 wins on flexibility, and the Biomnitrix is a beautiful disaster. Full spreadsheet in the comments with 40 data points per unit.',
+    tags: ['Watches', 'Ranking'],
+    likes: 318,
+    comments: 91,
+  },
+  {
+    id: 'p-03',
+    author: 'Imani Cole',
+    handle: '@imani',
+    avatarSeed: 'IC',
+    timeAgo: '2h',
+    title: 'The Alien X deadlock is the best writing device in the whole franchise',
+    body: 'Giving a character literal omnipotence and then making the limitation bureaucratic is genuinely brilliant. Power without consensus is just noise.',
+    tags: ['Lore', 'Alien X'],
+    likes: 984,
+    comments: 152,
+  },
+  {
+    id: 'p-04',
+    author: 'Theo Lindqvist',
+    handle: '@theolq',
+    avatarSeed: 'TL',
+    timeAgo: '5h',
+    title: 'Built a XLR8 speed calculator using in-universe travel times',
+    body: 'Cross-referenced twelve episodes with stated distances. Median sustained velocity lands around Mach 2.4, with a burst ceiling well past that.',
+    tags: ['Math', 'XLR8'],
+    likes: 227,
+    comments: 44,
+  },
+  {
+    id: 'p-05',
+    author: 'Suri Anand',
+    handle: '@suri',
+    avatarSeed: 'SA',
+    timeAgo: '9h',
+    title: 'Homeworld design appreciation thread: Petropia',
+    body: 'A planet that is structurally a single crystal lattice explains everything about Petrosapien regeneration. The worldbuilding actually holds up under scrutiny.',
+    tags: ['Worldbuilding', 'Petropia'],
+    likes: 176,
+    comments: 38,
+  },
+  {
+    id: 'p-06',
+    author: 'Miles Okonkwo',
+    handle: '@milesok',
+    avatarSeed: 'MO',
+    timeAgo: '1d',
+    title: 'Which form would you actually pick for a normal Tuesday?',
+    body: 'Not for combat. For commuting, chores, groceries. I am team Upgrade — every appliance in the house becomes cooperative.',
+    tags: ['Discussion', 'Fun'],
+    likes: 655,
+    comments: 210,
+  },
+]
+
+export const communityPosts = posts
+
+export const leaderboard: LeaderboardEntry[] = [
+  { id: 'l-01', rank: 1, name: 'Imani Cole', handle: '@imani', points: 48920, badge: 'Celestial', streak: 214 },
+  { id: 'l-02', rank: 2, name: 'Kade Oyelaran', handle: '@kade.exe', points: 44105, badge: 'Cosmic', streak: 187 },
+  { id: 'l-03', rank: 3, name: 'Nova Reyes', handle: '@novareyes', points: 39880, badge: 'Cosmic', streak: 156 },
+  { id: 'l-04', rank: 4, name: 'Miles Okonkwo', handle: '@milesok', points: 33470, badge: 'Galvan', streak: 132 },
+  { id: 'l-05', rank: 5, name: 'Suri Anand', handle: '@suri', points: 30115, badge: 'Galvan', streak: 118 },
+  { id: 'l-06', rank: 6, name: 'Theo Lindqvist', handle: '@theolq', points: 27690, badge: 'Plumber', streak: 96 },
+  { id: 'l-07', rank: 7, name: 'Lena Fitzgerald', handle: '@lenaf', points: 24310, badge: 'Plumber', streak: 84 },
+  { id: 'l-08', rank: 8, name: 'Ravi Bhatt', handle: '@ravib', points: 21075, badge: 'Recruit', streak: 61 },
+]
+
+export const communityStats = [
+  { label: 'Members', value: '128K' },
+  { label: 'Posts this week', value: '4,210' },
+  { label: 'Codex edits', value: '11,842' },
+  { label: 'Active now', value: '3,096' },
+]
